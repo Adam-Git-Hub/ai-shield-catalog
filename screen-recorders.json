@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "category": "screen-recorders",
+  "revision": 2026122301,
+  "entries": [
+    {
+      "name": "Bandicam",
+      "platform": "windows",
+      "kind": "process",
+      "value": "bdcam"
+    },
+    {
+      "name": "Camtasia Recorder",
+      "platform": "windows",
+      "kind": "process",
+      "value": "CamRecorder"
+    },
+    {
+      "name": "Camtasia Recorder",
+      "platform": "windows",
+      "kind": "process",
+      "value": "CamtasiaRecorder"
+    },
+    {
+      "name": "Camtasia Recorder",
+      "platform": "windows",
+      "kind": "process",
+      "value": "LegacyCamRecorder"
+    },
+    {
+      "name": "Captura",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Captura"
+    },
+    {
+      "name": "Debut Video Capture",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Debut"
+    },
+    {
+      "name": "FastStone Capture",
+      "platform": "windows",
+      "kind": "process",
+      "value": "FSCapture"
+    },
+    {
+      "name": "Loom",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Loom"
+    },
+    {
+      "name": "Loom",
+      "platform": "windows",
+      "kind": "process",
+      "value": "loom-recorder-production"
+    },
+    {
+      "name": "Mirillis Action!",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Action"
+    },
+    {
+      "name": "OBS Studio",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.obsproject.obs-studio"
+    },
+    {
+      "name": "OBS Studio",
+      "platform": "windows",
+      "kind": "process",
+      "value": "obs32"
+    },
+    {
+      "name": "OBS Studio",
+      "platform": "windows",
+      "kind": "process",
+      "value": "obs64"
+    },
+    {
+      "name": "QuickTime Player",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.apple.QuickTimePlayerX"
+    },
+    {
+      "name": "ScreenToGif",
+      "platform": "windows",
+      "kind": "process",
+      "value": "ScreenToGif"
+    },
+    {
+      "name": "Screenpresso",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Screenpresso"
+    },
+    {
+      "name": "ShareX",
+      "platform": "windows",
+      "kind": "process",
+      "value": "ShareX"
+    },
+    {
+      "name": "Snagit Capture",
+      "platform": "windows",
+      "kind": "process",
+      "value": "SnagitCapture"
+    },
+    {
+      "name": "Streamlabs Desktop",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Streamlabs Desktop"
+    },
+    {
+      "name": "Windows Snipping Tool",
+      "platform": "windows",
+      "kind": "process",
+      "value": "SnippingTool"
+    }
+  ]
+}

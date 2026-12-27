@@ -1,0 +1,331 @@
+{
+  "schema": 1,
+  "category": "ai-tools",
+  "revision": 2026122301,
+  "entries": [
+    {
+      "name": "Aider",
+      "platform": "linux",
+      "kind": "process",
+      "value": "aider"
+    },
+    {
+      "name": "Aider",
+      "platform": "macos",
+      "kind": "process",
+      "value": "aider"
+    },
+    {
+      "name": "Antigravity",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.google.antigravity"
+    },
+    {
+      "name": "ChatGPT Classic",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.openai.chat"
+    },
+    {
+      "name": "ChatGPT",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.openai.codex"
+    },
+    {
+      "name": "ChatGPT",
+      "platform": "windows",
+      "kind": "process",
+      "value": "ChatGPT"
+    },
+    {
+      "name": "Claude Code",
+      "platform": "linux",
+      "kind": "process",
+      "value": "claude"
+    },
+    {
+      "name": "Claude Code",
+      "platform": "macos",
+      "kind": "process",
+      "value": "claude"
+    },
+    {
+      "name": "Claude Code",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Claude Code"
+    },
+    {
+      "name": "Claude Cowork service",
+      "platform": "windows",
+      "kind": "process",
+      "value": "cowork-svc"
+    },
+    {
+      "name": "Claude",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.anthropic.claudefordesktop"
+    },
+    {
+      "name": "Claude",
+      "platform": "windows",
+      "kind": "package",
+      "value": "AnthropicPBC.Claude_fnn82j28hfe8t"
+    },
+    {
+      "name": "Claude",
+      "platform": "windows",
+      "kind": "package",
+      "value": "Claude_pzs8sxrjxfjjc"
+    },
+    {
+      "name": "Claude",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Claude"
+    },
+    {
+      "name": "Codex",
+      "platform": "linux",
+      "kind": "process",
+      "value": "codex"
+    },
+    {
+      "name": "Codex",
+      "platform": "macos",
+      "kind": "process",
+      "value": "codex"
+    },
+    {
+      "name": "Codex",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Codex"
+    },
+    {
+      "name": "Cursor",
+      "platform": "linux",
+      "kind": "process",
+      "value": "Cursor"
+    },
+    {
+      "name": "Cursor",
+      "platform": "linux",
+      "kind": "process",
+      "value": "cursor"
+    },
+    {
+      "name": "Cursor",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.todesktop.230313mzl4w4u92"
+    },
+    {
+      "name": "Cursor",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Cursor"
+    },
+    {
+      "name": "DeepL",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.linguee.DeepLCopyTranslator"
+    },
+    {
+      "name": "Doubao",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.bot.pc.doubao"
+    },
+    {
+      "name": "Gemini CLI",
+      "platform": "linux",
+      "kind": "process",
+      "value": "gemini"
+    },
+    {
+      "name": "Grok",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Grok"
+    },
+    {
+      "name": "Jan",
+      "platform": "linux",
+      "kind": "process",
+      "value": "Jan"
+    },
+    {
+      "name": "Jan",
+      "platform": "linux",
+      "kind": "process",
+      "value": "jan"
+    },
+    {
+      "name": "Jan",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Jan"
+    },
+    {
+      "name": "Kimi",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.moonshot.kimichat"
+    },
+    {
+      "name": "LM Studio",
+      "platform": "linux",
+      "kind": "process",
+      "value": "LM Studio"
+    },
+    {
+      "name": "LM Studio",
+      "platform": "linux",
+      "kind": "process",
+      "value": "lmstudio"
+    },
+    {
+      "name": "LM Studio",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "ai.elementlabs.lmstudio"
+    },
+    {
+      "name": "LM Studio",
+      "platform": "windows",
+      "kind": "process",
+      "value": "LM Studio"
+    },
+    {
+      "name": "LM Studio",
+      "platform": "windows",
+      "kind": "process",
+      "value": "lm-studio"
+    },
+    {
+      "name": "Microsoft 365 Copilot",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.microsoft.m365copilot"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.microsoft.copilot-mac"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "platform": "windows",
+      "kind": "package",
+      "value": "Microsoft.Copilot_8wekyb3d8bbwe"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Copilot"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Microsoft.Copilot"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "platform": "windows",
+      "kind": "process",
+      "value": "copilotapp"
+    },
+    {
+      "name": "Microsoft Copilot",
+      "platform": "windows",
+      "kind": "process",
+      "value": "copilotapphost"
+    },
+    {
+      "name": "Ollama runtime",
+      "platform": "macos",
+      "kind": "process",
+      "value": "ollama"
+    },
+    {
+      "name": "Ollama",
+      "platform": "linux",
+      "kind": "process",
+      "value": "ollama"
+    },
+    {
+      "name": "Ollama",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.electron.ollama"
+    },
+    {
+      "name": "Ollama",
+      "platform": "windows",
+      "kind": "process",
+      "value": "ollama app"
+    },
+    {
+      "name": "Ollama",
+      "platform": "windows",
+      "kind": "process",
+      "value": "ollama"
+    },
+    {
+      "name": "OpenCode",
+      "platform": "macos",
+      "kind": "process",
+      "value": "opencode"
+    },
+    {
+      "name": "Perplexity Comet",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "ai.perplexity.comet"
+    },
+    {
+      "name": "Perplexity",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Perplexity"
+    },
+    {
+      "name": "Siri",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.apple.Siri"
+    },
+    {
+      "name": "Windsurf",
+      "platform": "linux",
+      "kind": "process",
+      "value": "Windsurf"
+    },
+    {
+      "name": "Windsurf",
+      "platform": "linux",
+      "kind": "process",
+      "value": "windsurf"
+    },
+    {
+      "name": "Windsurf",
+      "platform": "macos",
+      "kind": "bundle",
+      "value": "com.exafunction.windsurf"
+    },
+    {
+      "name": "Windsurf",
+      "platform": "windows",
+      "kind": "process",
+      "value": "Windsurf"
+    }
+  ]
+}

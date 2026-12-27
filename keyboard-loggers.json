@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "category": "keyboard-loggers",
+  "revision": 2026122301,
+  "entries": [
+    {
+      "name": "AutoHotkey",
+      "platform": "windows",
+      "kind": "process",
+      "value": "AutoHotkey"
+    },
+    {
+      "name": "AutoHotkey",
+      "platform": "windows",
+      "kind": "process",
+      "value": "AutoHotkey32"
+    },
+    {
+      "name": "AutoHotkey",
+      "platform": "windows",
+      "kind": "process",
+      "value": "AutoHotkey64"
+    },
+    {
+      "name": "AutoHotkey",
+      "platform": "windows",
+      "kind": "process",
+      "value": "AutoHotkeyU32"
+    },
+    {
+      "name": "AutoHotkey",
+      "platform": "windows",
+      "kind": "process",
+      "value": "AutoHotkeyU64"
+    },
+    {
+      "name": "AutoIt",
+      "platform": "windows",
+      "kind": "process",
+      "value": "AutoIt3"
+    },
+    {
+      "name": "AutoIt",
+      "platform": "windows",
+      "kind": "process",
+      "value": "AutoIt3_x64"
+    },
+    {
+      "name": "Macro Recorder",
+      "platform": "windows",
+      "kind": "process",
+      "value": "MacroRecorder"
+    },
+    {
+      "name": "Pulover's Macro Creator",
+      "platform": "windows",
+      "kind": "process",
+      "value": "MacroCreator"
+    },
+    {
+      "name": "Pulover's Macro Creator",
+      "platform": "windows",
+      "kind": "process",
+      "value": "MacroCreator-x64"
+    },
+    {
+      "name": "Quick Macros",
+      "platform": "windows",
+      "kind": "process",
+      "value": "qm"
+    },
+    {
+      "name": "TinyTask",
+      "platform": "windows",
+      "kind": "process",
+      "value": "TinyTask"
+    }
+  ]
+}
